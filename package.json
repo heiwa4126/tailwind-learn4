@@ -9,10 +9,11 @@
     "preview": "vp preview",
     "bp": "tsc -b && vp build && vp preview",
     "audit": "pnpm audit",
-    "format": "vp fmt",
-    "lint": "vp lint --fix",
-    "check": "vp fmt && vp lint --fix",
-    "prepare": "vp config"
+    "format": "oxfmt",
+    "lint": "oxlint",
+    "check": "oxfmt && oxlint --fix",
+    "prepare": "vp config",
+    "lint-tsc": "tsc --noEmit"
   },
   "dependencies": {
     "react": "^19.3.1",

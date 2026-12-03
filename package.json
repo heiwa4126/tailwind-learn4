@@ -9,9 +9,9 @@
     "preview": "vp preview",
     "bp": "tsc -b && vp build && vp preview",
     "audit": "pnpm audit",
-    "format": "oxfmt",
-    "lint": "oxlint",
-    "check": "oxfmt && oxlint --fix",
+    "format": "vp fmt",
+    "lint": "vp lint",
+    "check": "vp fmt && vp lint --fix",
     "prepare": "vp config",
     "lint-tsc": "tsc --noEmit"
   },
